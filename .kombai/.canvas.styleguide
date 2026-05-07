@@ -1,0 +1,36 @@
+{
+  "guides": [
+    {
+      "id": "style_9ece42d0a014",
+      "name": "CampusFund Premium",
+      "theme": {
+        "seedColor": "#0d6efd",
+        "colorThemeName": "CampusFund Trust",
+        "palette": {
+          "primary": "#0d6efd",
+          "secondary": "#f8f9fa",
+          "tertiary": "#198754",
+          "neutral": "#212529"
+        },
+        "fonts": {
+          "headline": {
+            "family": "Inter",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          },
+          "body": {
+            "family": "Inter",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          },
+          "label": {
+            "family": "Inter",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          }
+        },
+        "cornerRadius": "large"
+      },
+      "designInstructions": "**Visual Language & Atmosphere**\nThe design must convey high trust, transparency, and professional empathy. It should mirror modern fintech aesthetics—clean white space, crisp typography, and subtle shadows. The atmosphere is optimistic and helpful, not purely clinical.\n\n**Layout & Spacing**\n- Use a generous 8px/4px grid system for consistent breathing room.\n- Containers should have soft `rounded-2xl` or `rounded-3xl` corners.\n- Section spacing should be airy (padding `py-16` to `py-24` on desktop) to allow the eye to rest.\n\n**Components & Interactions**\n- **Cards**: Use white or extremely light gray backgrounds with very soft, large-radius shadows (`shadow-xl shadow-blue-500/5`).\n- **Buttons**: Primary buttons feature a subtle gradient or solid deep blue with a smooth transform on hover (scale up by 2%).\n- **Inputs**: Large, clean inputs with `border-gray-200` that glow primary blue on focus.\n- **Badges**: Rounded pills with low-opacity backgrounds (e.g., green-100 bg with green-700 text).\n\n**Trust Indicators**\n- Use iconography from Phosphor or Lucide that feels thin and modern.\n- Include subtle \"Verified\" badges with checkmarks next to student names.\n- Progress bars should be thick, with rounded ends and high-contrast completion colors.\n\n**Dark Mode Strategy**\n- Transition to a deep charcoal or navy background (`#0b1120`).\n- Surface cards should be a slightly lighter shade (`#1e293b`) with borders instead of heavy shadows.\n- Text primary should be white, text secondary a soft blue-gray.\n\n**Typography**\n- Headlines: Inter SemiBold with tight letter-spacing (`tracking-tight`).\n- Body: Inter Regular for readability.\n- Accents: All-caps small text for labels/categories.",
+      "created": "2026-05-04T11:42:16.658833+00:00",
+      "modified": "2026-05-04T11:42:16.658833+00:00"
+    }
+  ]
+}
